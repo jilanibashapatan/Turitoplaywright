@@ -1,0 +1,6 @@
+npm(Node package manager)--npm for installation purpose , for execution we will user npx
+
+1.Install nodejs 
+2.Vs code editor 
+3.Create folder and open into vs code
+  to verify playwright version   npx playwright --version 
